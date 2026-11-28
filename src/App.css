@@ -1,0 +1,299 @@
+/* EN-TÊTE */
+
+.entete {
+  background-color: #0b2e20;
+  border-bottom: 3px solid #c9a84c;
+  padding: 25px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.identite {
+  display: flex;
+  flex-direction: column;
+}
+
+.nom-club {
+  font-size: 28px;
+  font-weight: bold;
+  color: #c9a84c;
+  letter-spacing: 3px;
+}
+
+.slogan {
+  font-size: 13px;
+  color: #ffffff;
+  letter-spacing: 2px;
+}
+
+/* NAVIGATION */
+
+.navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.navigation a {
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.navigation a:hover {
+  color: #c9a84c;
+}
+
+/* ACCUEIL */
+
+.accueil {
+  min-height: 450px;
+  background: linear-gradient(135deg, #081c15, #1b4332);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.accueil h1 {
+  font-size: clamp(36px, 6vw, 65px);
+  color: #c9a84c;
+  letter-spacing: 4px;
+}
+
+.accueil p {
+  font-size: 20px;
+  margin-top: 15px;
+}
+
+/* SECTIONS */
+
+.club,
+.effectif,
+.partenaires {
+  padding: 70px 8%;
+  text-align: center;
+}
+
+.club,
+.partenaires {
+  background-color: #0b2e20;
+}
+
+.effectif {
+  background-color: #081c15;
+}
+
+section h2 {
+  color: #c9a84c;
+  font-size: 32px;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.club p {
+  max-width: 900px;
+  margin: 15px auto;
+  font-size: 18px;
+}
+
+/* CARTES DES JOUEURS */
+
+.carte {
+  background-color: #123d2b;
+  border: 1px solid #c9a84c;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.carte:hover {
+  transform: translateY(-5px);
+}
+
+.carte img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.carte h3 {
+  color: #c9a84c;
+  margin-top: 15px;
+}
+
+/* PIED DE PAGE */
+
+.pied-de-page {
+  background-color: #04110b;
+  border-top: 3px solid #c9a84c;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.pied-de-page h3 {
+  color: #c9a84c;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.pied-de-page p {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+/* VERSION MOBILE */
+
+@media (max-width: 768px) {
+  .entete {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .navigation {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .accueil {
+    min-height: 350px;
+  }
+}
+/* AMÉLIORATION DE L'EN-TÊTE */
+
+.entete {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 5%;
+  background-color: #081c15;
+  border-bottom: 2px solid #c9a84c;
+}
+
+.identite {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 18px;
+}
+
+.logo-club {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+}
+
+.identite-texte {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.nom-club {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #c9a84c;
+}
+
+.slogan {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #ffffff;
+}
+
+.navigation a {
+  transition: color 0.3s ease;
+}
+
+.navigation a:hover {
+  color: #c9a84c;
+}
+
+@media (max-width: 768px) {
+  .entete {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nom-club {
+    font-size: 18px;
+  }
+
+  .logo-club {
+    width: 70px;
+    height: 70px;
+  }
+}
+/* ========================================
+   CORRECTION DE LA LISIBILITÉ DES TEXTES
+======================================== */
+
+.accueil,
+.club,
+.effectif,
+.calendrier,
+.statistiques,
+.galerie,
+.partenaires {
+  color: #ffffff;
+}
+
+.accueil p,
+.club p,
+.effectif p,
+.calendrier p,
+.statistiques p,
+.galerie p,
+.partenaires p {
+  color: #ffffff;
+}
+
+footer,
+footer p,
+footer span {
+  color: #ffffff;
+}
+/* ========================================
+   CORRECTION DES PAGES À FOND CLAIR
+======================================== */
+
+.calendrier,
+.statistiques,
+.galerie {
+  background-color: #f4f4f4;
+  color: #1a1a1a;
+  padding: 60px 5%;
+  min-height: 450px;
+}
+
+.calendrier h1,
+.statistiques h1,
+.galerie h1 {
+  color: #003d29;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.calendrier h2,
+.statistiques h2,
+.galerie h2 {
+  color: #006b45;
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+.calendrier p,
+.statistiques p,
+.galerie p {
+  color: #333333;
+  line-height: 1.8;
+}

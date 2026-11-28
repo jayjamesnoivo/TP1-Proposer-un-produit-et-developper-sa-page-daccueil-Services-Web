@@ -1,0 +1,515 @@
+/* =========================================
+   MONTREALISTA FC — PAGE LE CLUB
+========================================= */
+
+.pageClub {
+    width: 100%;
+    background-color: #f2f2f2;
+    color: #222222;
+}
+
+/* =========================================
+   SECTION PRINCIPALE
+========================================= */
+
+.hero {
+    background: linear-gradient(
+        135deg,
+        #081e16,
+        #174331
+    );
+    padding: 100px 25px;
+    text-align: center;
+}
+
+.surtitre {
+    display: block;
+    color: #d4af37;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    color: #ffffff;
+    font-size: clamp(42px, 6vw, 76px);
+    margin: 0 0 15px;
+}
+
+.hero h2 {
+    color: #d4af37;
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+.hero p {
+    color: #ffffff;
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   SECTIONS COMMUNES
+========================================= */
+
+.histoire,
+.identite,
+.symbole,
+.mission,
+.direction,
+.competitions,
+.ligue {
+    padding: 75px 25px;
+    text-align: center;
+}
+
+.pageClub section:not(.hero) > h2 {
+    font-size: clamp(28px, 4vw, 38px);
+    letter-spacing: 2px;
+    margin: 0 0 20px;
+}
+
+.separateur {
+    width: 70px;
+    height: 4px;
+    background-color: #d4af37;
+    margin: 0 auto 35px;
+}
+
+.pageClub section > p {
+    max-width: 850px;
+    margin: 0 auto 22px;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   HISTOIRE
+========================================= */
+
+.histoire {
+    background-color: #f2f2f2;
+}
+
+.histoire h2 {
+    color: #003d2b;
+}
+
+.histoire p {
+    color: #333333;
+}
+
+/* =========================================
+   IDENTITÉ DU CLUB
+========================================= */
+
+.identite {
+    background-color: #0c2e23;
+}
+
+.identite > h2 {
+    color: #d4af37;
+}
+
+.logo {
+    display: block;
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 45px;
+}
+
+.grilleIdentite {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.carteIdentite {
+    background-color: #123d2e;
+    border-bottom: 3px solid #d4af37;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.carteIdentite h3 {
+    color: #d4af37;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.carteIdentite p {
+    color: #ffffff;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.couleurs {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.couleurs span {
+    display: block;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 1px solid #ffffff;
+}
+
+.vert {
+    background-color: #003d2b;
+}
+
+.blanc {
+    background-color: #ffffff;
+}
+
+.dore {
+    background-color: #d4af37;
+}
+
+/* =========================================
+   EMBLÈME
+========================================= */
+
+.symbole {
+    background-color: #ffffff;
+}
+
+.symbole > h2 {
+    color: #003d2b;
+}
+
+.symbole > p {
+    color: #333333;
+}
+
+/* =========================================
+   MISSION ET VALEURS
+========================================= */
+
+.mission {
+    background-color: #f2f2f2;
+}
+
+.mission > h2 {
+    color: #003d2b;
+}
+
+.mission > p {
+    color: #333333;
+}
+
+.grilleValeurs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 40px auto 0;
+}
+
+.carteValeur {
+    background-color: #0c2e23;
+    border-bottom: 3px solid #d4af37;
+    padding: 35px 25px;
+    transition: transform 0.25s ease;
+}
+
+.carteValeur:hover {
+    transform: translateY(-5px);
+}
+
+.carteValeur h3 {
+    color: #d4af37;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.carteValeur p {
+    color: #ffffff;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   DIRECTION
+========================================= */
+
+.direction {
+    background-color: #0c2e23;
+}
+
+.direction > h2 {
+    color: #d4af37;
+}
+
+.carteDirection {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 45px 30px;
+    background-color: #123d2e;
+    border-bottom: 4px solid #d4af37;
+}
+
+.badge {
+    display: inline-block;
+    background-color: #d4af37;
+    color: #081e16;
+    padding: 10px 18px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+.carteDirection h3 {
+    color: #ffffff;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.carteDirection p {
+    color: #ffffff;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* =========================================
+   COMPÉTITIONS
+========================================= */
+
+.competitions {
+    background-color: #ffffff;
+}
+
+.competitions > h2 {
+    color: #003d2b;
+}
+
+.grilleCompetitions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.carteCompetition {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #0c2e23;
+    border-bottom: 4px solid #d4af37;
+    padding: 40px 25px;
+}
+
+.carteCompetition h3 {
+    color: #ffffff;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.format {
+    display: block;
+    color: #d4af37;
+    font-size: 55px;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.carteCompetition p {
+    color: #ffffff;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.carteCompetition .bouton {
+    margin-top: auto;
+}
+
+/* =========================================
+   LIGUE OFFICIELLE
+========================================= */
+
+.ligue {
+    background: linear-gradient(
+        135deg,
+        #081e16,
+        #174331
+    );
+}
+
+.ligue > h2 {
+    color: #d4af37;
+}
+
+.ligue h3 {
+    color: #ffffff;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.sigle {
+    display: block;
+    color: #d4af37;
+    font-size: 50px;
+    font-weight: 800;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.ligue p {
+    color: #ffffff;
+}
+
+/* =========================================
+   BOUTONS
+========================================= */
+
+.boutons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.bouton,
+.boutonSecondaire {
+    display: inline-block;
+    padding: 16px 28px;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    text-align: center;
+    border: 2px solid #d4af37;
+    transition: background-color 0.25s ease,
+                color 0.25s ease;
+}
+
+.bouton {
+    background-color: #d4af37;
+    color: #081e16;
+    margin-top: 20px;
+}
+
+.bouton:hover {
+    background-color: #ffffff;
+    border-color: #ffffff;
+    color: #003d2b;
+}
+
+.boutonSecondaire {
+    background-color: transparent;
+    color: #ffffff;
+    margin-top: 20px;
+}
+
+.boutonSecondaire:hover {
+    background-color: #d4af37;
+    color: #081e16;
+}
+
+.bouton:focus-visible,
+.boutonSecondaire:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 4px;
+}
+
+/* =========================================
+   ADAPTATION TABLETTES
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .grilleIdentite,
+    .grilleValeurs {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* =========================================
+   ADAPTATION TÉLÉPHONES
+========================================= */
+
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 65px 20px;
+    }
+
+    .hero h2 {
+        font-size: 22px;
+    }
+
+    .surtitre {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .histoire,
+    .identite,
+    .symbole,
+    .mission,
+    .direction,
+    .competitions,
+    .ligue {
+        padding: 50px 20px;
+    }
+
+    .grilleIdentite,
+    .grilleValeurs,
+    .grilleCompetitions {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .logo {
+        width: 140px;
+    }
+
+    .carteDirection h3 {
+        font-size: 26px;
+    }
+
+    .boutons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .bouton,
+    .boutonSecondaire {
+        max-width: 100%;
+    }
+
+}
+
+/* =========================================
+   ACCESSIBILITÉ
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .carteValeur,
+    .bouton,
+    .boutonSecondaire {
+        transition: none;
+    }
+
+    .carteValeur:hover {
+        transform: none;
+    }
+
+}

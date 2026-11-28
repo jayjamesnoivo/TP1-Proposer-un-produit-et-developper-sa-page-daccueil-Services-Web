@@ -1,0 +1,497 @@
+/* ========================================
+   PAGE ACCUEIL - MONTREALISTA FC
+======================================== */
+
+.accueil {
+  width: 100%;
+  background: #f2f2f2;
+}
+
+/* BANNIÈRE PRINCIPALE */
+
+.hero {
+  background: linear-gradient(
+    135deg,
+    #081d15,
+    #174632
+  );
+  padding: 70px 20px 85px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.logo {
+  width: 155px;
+  height: auto;
+  margin-bottom: 25px;
+}
+
+.surtitre {
+  display: block;
+  color: #d4af37;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin-bottom: 15px;
+}
+
+.hero h1 {
+  color: #ffffff;
+  font-size: clamp(42px, 6vw, 85px);
+  line-height: 1.1;
+  margin-bottom: 10px;
+}
+
+.hero h2 {
+  color: #d4af37;
+  font-size: clamp(20px, 3vw, 32px);
+  letter-spacing: 3px;
+}
+
+.hero p {
+  color: #ffffff;
+  max-width: 750px;
+  margin: 30px auto;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* BOUTONS */
+
+.boutons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.boutonPrincipal,
+.boutonSecondaire {
+  display: inline-block;
+  padding: 15px 28px;
+  border: 2px solid #d4af37;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.boutonPrincipal {
+  background: #d4af37;
+  color: #081d15;
+}
+
+.boutonPrincipal:hover {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #003d29;
+}
+
+.boutonSecondaire {
+  background: transparent;
+  color: #ffffff;
+}
+
+.boutonSecondaire:hover {
+  background: #d4af37;
+  color: #081d15;
+}
+
+/* LE CLUB EN CHIFFRES */
+
+.chiffres {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: #00452f;
+  padding: 35px 5%;
+  border-top: 3px solid #d4af37;
+  border-bottom: 3px solid #d4af37;
+}
+
+.chiffres div {
+  text-align: center;
+  padding: 15px;
+}
+
+.chiffres strong {
+  display: block;
+  color: #d4af37;
+  font-size: 45px;
+  font-weight: 800;
+}
+
+.chiffres span {
+  display: block;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+/* PRÉSENTATION */
+
+.presentation {
+  padding: 75px 25px;
+  text-align: center;
+  background: #f2f2f2;
+}
+
+.presentation h2 {
+  color: #003d29;
+  font-size: 36px;
+  margin-bottom: 25px;
+}
+
+.presentation p {
+  max-width: 850px;
+  margin: 0 auto 20px;
+  color: #26352e;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.presentation a {
+  margin-top: 20px;
+}
+
+/* COMPÉTITIONS */
+
+.competitions {
+  padding: 70px 6%;
+  background: #ffffff;
+  text-align: center;
+}
+
+.competitions h2 {
+  color: #003d29;
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.grille {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.carte {
+  background: #0c3022;
+  padding: 40px 25px;
+  border-bottom: 4px solid #d4af37;
+  transition: transform 0.3s ease;
+}
+
+.carte:hover {
+  transform: translateY(-5px);
+}
+
+.format {
+  display: block;
+  color: #d4af37;
+  font-size: 55px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.carte h3 {
+  color: #ffffff;
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.carte p {
+  color: #ffffff;
+  line-height: 1.8;
+  margin-bottom: 10px;
+}
+
+.carte a {
+  display: inline-block;
+  color: #d4af37;
+  margin-top: 20px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* LIGUE OFFICIELLE */
+
+.ligue {
+  background: #0c3022;
+  text-align: center;
+  padding: 65px 25px;
+}
+
+.ligue h2 {
+  color: #d4af37;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.ligue h3 {
+  color: #ffffff;
+  font-size: 25px;
+}
+
+.ligue p {
+  color: #ffffff;
+  max-width: 700px;
+  margin: 25px auto;
+  line-height: 1.8;
+}
+
+/* PARTENAIRES */
+
+.partenaires {
+  padding: 70px 6%;
+  background: #f2f2f2;
+  text-align: center;
+}
+
+.partenaires h2 {
+  color: #003d29;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.partenaires p {
+  color: #26352e;
+  margin-bottom: 35px;
+}
+
+.grillePartenaires {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto 35px;
+}
+
+.grillePartenaires div {
+  background: #ffffff;
+  color: #003d29;
+  border-bottom: 3px solid #d4af37;
+  padding: 40px 20px;
+  font-size: 22px;
+  font-weight: 800;
+  box-shadow: 0 4px 15px #00000010;
+}
+
+/* VERSION MOBILE */
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 50px 20px;
+  }
+
+  .logo {
+    width: 120px;
+  }
+
+  .chiffres {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grille {
+    grid-template-columns: 1fr;
+  }
+
+  .grillePartenaires {
+    grid-template-columns: 1fr;
+  }
+
+  .presentation h2,
+  .competitions h2,
+  .ligue h2,
+  .partenaires h2 {
+    font-size: 28px;
+  }
+
+  .boutons {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carte,
+  .boutonPrincipal,
+  .boutonSecondaire {
+    transition: none;
+  }
+
+  .carte:hover {
+    transform: none;
+  }
+}
+/* Suppression du logo supplémentaire sur la page d'accueil */
+
+.hero img[src$="MontrealistaFC.png"] {
+    display: none !important;
+}
+/* =========================================
+   CORRECTIONS VISUELLES — PAGE D'ACCUEIL
+========================================= */
+
+/* Couleur des titres 7V7 et 11V11 */
+
+.competitions .carte h2 {
+    color: #d4af37 !important;
+    font-size: 42px;
+    font-weight: 700;
+    margin: 15px 0 25px;
+    text-align: center;
+}
+
+/* Section Montrealista FC en chiffres */
+
+.informations {
+    background-color: #f2f2f2;
+    padding: 75px 20px 80px;
+    text-align: center;
+}
+
+/* Titre principal de la section */
+
+.informations > h2 {
+    color: #003d2b !important;
+    font-size: 36px;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 2px;
+    margin: 0 0 40px;
+}
+
+/* Organisation des quatre cartes */
+
+.informations .grille {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Apparence des cartes */
+
+.informations .carte {
+    background-color: #0c2e23;
+    border-bottom: 4px solid #d4af37;
+    padding: 40px 25px;
+    text-align: center;
+}
+
+/* Chiffres des cartes */
+
+.informations .carte h2 {
+    color: #d4af37 !important;
+    font-size: 48px;
+    font-weight: 700;
+    margin: 0 0 15px;
+    text-align: center;
+}
+
+/* Descriptions des cartes */
+
+.informations .carte p {
+    color: #ffffff !important;
+    font-size: 16px;
+    margin: 0;
+    text-align: center;
+}
+
+/* Adaptation pour les téléphones */
+
+@media (max-width: 768px) {
+
+    .informations {
+        padding: 50px 20px 60px;
+    }
+
+    .informations > h2 {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+
+    .informations .grille {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .informations .carte h2 {
+        font-size: 38px;
+    }
+
+    .competitions .carte h2 {
+        font-size: 36px;
+    }
+}
+/* =========================================
+   GRILLE DE DÉCOUVERTE DU CLUB
+========================================= */
+
+.decouverte {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #f4f5f4;
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.decouverte > h2 {
+    color: #003d2b;
+    font-size: 38px;
+    font-weight: 800;
+    text-align: center;
+    margin: 0 0 20px;
+}
+
+.decouverte > h2::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: #d4af37;
+    margin: 20px auto;
+}
+
+.introduction {
+    color: #555555;
+    font-size: 16px;
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 40px;
+    line-height: 1.7;
+}
+
+.grilleDecouverte {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 25px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+@media (max-width: 1024px) {
+    .grilleDecouverte {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .decouverte {
+        padding: 50px 20px;
+    }
+
+    .decouverte > h2 {
+        font-size: 28px;
+    }
+
+    .grilleDecouverte {
+        grid-template-columns: 1fr;
+    }
+}

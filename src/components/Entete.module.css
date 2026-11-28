@@ -1,0 +1,194 @@
+/* ========================================
+   EN-TÊTE — MONTREALISTA FC
+======================================== */
+
+.header {
+  width: 100%;
+  background-color: var(--vert-fonce);
+  color: var(--blanc);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+/* Barre supérieure */
+
+.topBar {
+  background-color: var(--vert-profond);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 8px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.topBar span {
+  color: var(--dore);
+}
+
+/* Identité du club */
+
+.brandBar {
+  max-width: 1440px;
+  margin: auto;
+  padding: 22px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.identity {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  width: 95px;
+  height: 95px;
+  object-fit: contain;
+}
+
+.brandText {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.clubName {
+  font-family: var(--police-titre);
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  line-height: 1;
+  color: var(--blanc);
+}
+
+.foundation {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--dore);
+}
+
+.motto {
+  font-family: var(--police-titre);
+  font-size: 23px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--blanc);
+}
+
+/* Barre de navigation */
+
+.navigation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--blanc);
+  border-bottom: 4px solid var(--vert-principal);
+  padding: 0 5%;
+}
+
+.navigation a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 25px;
+  color: var(--vert-fonce);
+  font-family: var(--police-titre);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: background-color 0.25s ease,
+              color 0.25s ease;
+}
+
+.navigation a:hover {
+  background-color: var(--gris-clair);
+  color: var(--vert-principal);
+}
+
+.navigation a.active {
+  background-color: var(--vert-principal);
+  color: var(--blanc);
+}
+
+.navigation a.active::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background-color: var(--dore);
+}
+
+/* Tablettes */
+
+@media (max-width: 1100px) {
+  .navigation a {
+    padding: 18px 15px;
+    font-size: 18px;
+  }
+
+  .motto {
+    font-size: 18px;
+  }
+}
+
+/* Téléphones */
+
+@media (max-width: 768px) {
+  .topBar {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .topBar span {
+    display: none;
+  }
+
+  .brandBar {
+    justify-content: center;
+    padding: 20px;
+  }
+
+  .identity {
+    gap: 12px;
+  }
+
+  .logo {
+    width: 65px;
+    height: 65px;
+  }
+
+  .clubName {
+    font-size: 28px;
+  }
+
+  .foundation {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .motto {
+    display: none;
+  }
+
+  .navigation {
+    flex-wrap: wrap;
+    padding: 0;
+  }
+
+  .navigation a {
+    font-size: 16px;
+    padding: 12px 14px;
+  }
+}

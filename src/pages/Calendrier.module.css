@@ -1,0 +1,266 @@
+/* PAGE CALENDRIER */
+
+.calendrier {
+  width: 100%;
+  background-color: #f2f2f2;
+  color: #003d2b;
+}
+
+/* INTRODUCTION */
+
+.hero {
+  background: linear-gradient(135deg, #091f17, #174331);
+  padding: 75px 20px;
+  text-align: center;
+  border-bottom: 4px solid #d4af37;
+}
+
+.hero > span {
+  display: block;
+  color: #d4af37;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  color: #ffffff;
+  font-size: clamp(30px, 5vw, 55px);
+  margin: 0 0 20px;
+}
+
+.hero p {
+  color: #ffffff;
+  font-size: 16px;
+  margin: 0;
+}
+
+/* SECTION PRINCIPALE */
+
+.section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 25px 75px;
+  text-align: center;
+}
+
+.section h2 {
+  color: #003d2b;
+  font-size: 36px;
+  margin: 0 0 20px;
+}
+
+.separateur {
+  width: 70px;
+  height: 4px;
+  background-color: #d4af37;
+  margin: 0 auto 25px;
+}
+
+.description {
+  color: #333333;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* COMPTEURS */
+
+.resume {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 750px;
+  margin: 35px auto;
+}
+
+.resume > div {
+  background-color: #0c2e23;
+  border-bottom: 4px solid #d4af37;
+  padding: 25px 15px;
+}
+
+.resume strong {
+  display: block;
+  color: #d4af37;
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.resume span {
+  display: block;
+  color: #ffffff;
+  font-size: 15px;
+}
+
+/* TABLEAU DU CALENDRIER */
+
+.tableauConteneur {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 40px;
+  border-bottom: 4px solid #d4af37;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.tableau {
+  width: 100%;
+  min-width: 700px;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.tableau thead {
+  background-color: #003d2b;
+}
+
+.tableau th {
+  color: #ffffff;
+  padding: 20px 15px;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  border-bottom: 3px solid #d4af37;
+}
+
+.tableau td {
+  color: #222222;
+  padding: 20px 15px;
+  font-size: 14px;
+  border-bottom: 1px solid #dddddd;
+}
+
+.tableau tbody tr:nth-child(even) {
+  background-color: #f4f6f5;
+}
+
+.tableau tbody tr:hover {
+  background-color: #e2eee7;
+}
+
+.tableau .adversaire {
+  color: #003d2b;
+  font-weight: 700;
+}
+
+/* DOMICILE ET EXTERIEUR */
+
+.domicile,
+.exterieur {
+  display: inline-block;
+  min-width: 45px;
+  padding: 7px 12px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.domicile {
+  background-color: #006747;
+  color: #ffffff;
+}
+
+.exterieur {
+  background-color: #d4af37;
+  color: #003d2b;
+}
+
+.tableau .resultat {
+  color: #666666;
+  font-style: italic;
+}
+
+.note {
+  color: #666666;
+  font-size: 13px;
+  margin-top: 20px;
+  text-align: left;
+}
+
+/* BOUTON */
+
+.bouton {
+  display: inline-block;
+  background-color: #003d2b;
+  color: #ffffff;
+  border: 2px solid #003d2b;
+  padding: 16px 25px;
+  margin-top: 30px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.bouton:hover {
+  background-color: #d4af37;
+  border-color: #d4af37;
+  color: #003d2b;
+}
+
+/* SAISON ESTIVALE */
+
+.ete {
+  background-color: #0c2e23;
+  padding: 65px 25px;
+  text-align: center;
+}
+
+.ete h2 {
+  color: #d4af37;
+  font-size: 36px;
+  margin: 0 0 25px;
+}
+
+.ete h3 {
+  color: #ffffff;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.ete p {
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* VERSION MOBILE */
+
+@media (max-width: 768px) {
+
+  .hero {
+    padding: 50px 20px;
+  }
+
+  .section {
+    padding: 40px 15px;
+  }
+
+  .section h2,
+  .ete h2 {
+    font-size: 27px;
+  }
+
+  .resume {
+    gap: 10px;
+  }
+
+  .resume > div {
+    padding: 20px 8px;
+  }
+
+  .resume strong {
+    font-size: 30px;
+  }
+
+  .resume span {
+    font-size: 12px;
+  }
+
+  .tableau th,
+  .tableau td {
+    padding: 15px 10px;
+    font-size: 12px;
+  }
+
+}

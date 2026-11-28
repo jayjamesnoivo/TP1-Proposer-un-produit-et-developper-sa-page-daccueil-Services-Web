@@ -1,0 +1,317 @@
+.effectif {
+  background-color: #f2f2f2;
+  color: #003d2b;
+  min-height: 70vh;
+}
+
+/* =========================
+   INTRODUCTION
+========================= */
+
+.hero {
+  background: linear-gradient(135deg, #091f17, #123e2e);
+  text-align: center;
+  padding: 80px 25px 65px;
+  border-bottom: 4px solid #d4af37;
+}
+
+.saison {
+  display: block;
+  color: #d4af37;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  color: #ffffff;
+  font-size: 58px;
+  margin: 0 0 20px;
+  line-height: 1.2;
+}
+
+.hero p {
+  color: #ffffff;
+  max-width: 750px;
+  margin: 0 auto;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* =========================
+   COMPTEURS
+========================= */
+
+.resume {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  max-width: 1100px;
+  margin: 45px auto 0;
+  gap: 15px;
+}
+
+.stat {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  padding: 25px 12px;
+  text-align: center;
+}
+
+.stat strong {
+  display: block;
+  color: #d4af37;
+  font-size: 38px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.stat span {
+  display: block;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* =========================
+   CONTENU PRINCIPAL
+========================= */
+
+.conteneur {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 65px 30px;
+}
+
+.groupe {
+  margin-bottom: 65px;
+}
+
+.groupe:last-child {
+  margin-bottom: 0;
+}
+
+.titreGroupe {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  border-bottom: 3px solid #d4af37;
+  padding-bottom: 15px;
+  margin-bottom: 30px;
+}
+
+.titreGroupe h2 {
+  color: #003d2b;
+  font-size: 32px;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.titreGroupe span {
+  background-color: #006747;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 8px 15px;
+  white-space: nowrap;
+}
+
+/* =========================
+   CARTES DES JOUEURS
+========================= */
+
+.grille {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.carte {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #103a2a, #091f17);
+  border: 1px solid #174c38;
+  border-bottom: 4px solid #d4af37;
+  padding: 45px 18px 30px;
+  min-height: 220px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.carte:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+.drapeau {
+  font-size: 42px;
+  line-height: 1.3;
+  margin-bottom: 18px;
+  font-family: "Segoe UI Emoji", "Apple Color Emoji",
+    "Noto Color Emoji", sans-serif;
+}
+
+.carte h3 {
+  color: #ffffff;
+  font-size: 23px;
+  line-height: 1.3;
+  margin: 0 0 12px;
+  overflow-wrap: anywhere;
+}
+
+.nationalite {
+  color: #e5e5e5;
+  font-size: 14px;
+  margin: 0 0 20px;
+}
+
+.position {
+  display: inline-block;
+  color: #d4af37;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* =========================
+   CAPITAINE
+========================= */
+
+.capitaine {
+  border: 2px solid #d4af37;
+  border-bottom: 5px solid #d4af37;
+  background: linear-gradient(145deg, #174b35, #091f17);
+}
+
+.badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background-color: #d4af37;
+  color: #091f17;
+  padding: 7px 12px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* =========================
+   DEVISE DU CLUB
+========================= */
+
+.devise {
+  background-color: #003d2b;
+  border-top: 3px solid #d4af37;
+  text-align: center;
+  padding: 55px 20px;
+}
+
+.devise h2 {
+  color: #d4af37;
+  font-size: 32px;
+  margin: 0 0 15px;
+  letter-spacing: 2px;
+}
+
+.devise p {
+  color: #ffffff;
+  font-size: 16px;
+  margin: 0;
+}
+
+/* =========================
+   TABLETTES
+========================= */
+
+@media (max-width: 1024px) {
+  .grille {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .resume {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* =========================
+   TELEPHONES
+========================= */
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 50px 20px;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  .resume {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .conteneur {
+    padding: 40px 20px;
+  }
+
+  .grille {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .titreGroupe h2 {
+    font-size: 24px;
+  }
+
+  .carte {
+    padding: 40px 12px 25px;
+    min-height: 200px;
+  }
+
+  .carte h3 {
+    font-size: 19px;
+  }
+
+  .drapeau {
+    font-size: 34px;
+  }
+
+  .devise h2 {
+    font-size: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .grille {
+    grid-template-columns: 1fr;
+  }
+
+  .titreGroupe {
+    flex-wrap: wrap;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carte {
+    transition: none;
+  }
+
+  .carte:hover {
+    transform: none;
+  }
+}
