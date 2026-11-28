@@ -20,6 +20,12 @@ Le club évolue dans la Ligue de soccer amateur du Québec (LSAQ) et participe �
 - Saison hivernale 2027 — Soccer 7V7.
 - Saison estivale 2027 — Soccer 11V11.
 
+## 🌐 Site Web officiel
+
+Découvrez le site Web officiel de Montrealista FC, accessible en ligne depuis un ordinateur, une tablette ou un téléphone intelligent.
+
+[![Visiter le site](https://img.shields.io/badge/MONTREALISTA_FC-VISITER_LE_SITE-004D36?style=for-the-badge)](https://jayjamesnoivo.github.io/TP1-Proposer-un-produit-et-developper-sa-page-daccueil-Services-Web/)
+
 ## 🎯 Objectifs du projet
 
 - Présenter l'histoire et l'identité du club.
